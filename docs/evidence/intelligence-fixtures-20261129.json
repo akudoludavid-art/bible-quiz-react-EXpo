@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-29",
+  "scope": "V8 isolate: same function definitions and fixture functions; not Node file runner, not production or full corpus",
+  "tests": [
+    {
+      "name": "stage forward references without modifying input",
+      "status": "PASS"
+    },
+    {
+      "name": "reject stale base",
+      "status": "PASS"
+    },
+    {
+      "name": "exact stored batch replay is a no-op",
+      "status": "PASS"
+    },
+    {
+      "name": "changed batch ID replay rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "same record is not duplicated",
+      "status": "PASS"
+    },
+    {
+      "name": "changed existing ID blocked",
+      "status": "PASS"
+    },
+    {
+      "name": "identity overlap requests review, never merge",
+      "status": "PASS"
+    },
+    {
+      "name": "dangling source blocks whole package",
+      "status": "PASS"
+    },
+    {
+      "name": "wrong-kind reference blocked",
+      "status": "PASS"
+    },
+    {
+      "name": "untrusted publication flag rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "duplicate option text normalized",
+      "status": "PASS"
+    },
+    {
+      "name": "taxonomy cycle rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "landmark predecessor must exist",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid prototype key rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "coverage counts variants, families, facts separately",
+      "status": "PASS"
+    },
+    {
+      "name": "coverage rejects duplicate allow-list IDs",
+      "status": "PASS"
+    },
+    {
+      "name": "selection excludes recent families when supply permits",
+      "status": "PASS"
+    },
+    {
+      "name": "selection relaxes recency only if needed",
+      "status": "PASS"
+    },
+    {
+      "name": "shared ranked scope cannot be player-restricted",
+      "status": "PASS"
+    },
+    {
+      "name": "same fact cannot fill two slots under different families",
+      "status": "PASS"
+    },
+    {
+      "name": "unapproved variant excluded by trusted release allow-list",
+      "status": "PASS"
+    },
+    {
+      "name": "search budget is distinguished from shortage",
+      "status": "PASS"
+    },
+    {
+      "name": "snapshot freezes revisions and option IDs without answer key",
+      "status": "PASS"
+    },
+    {
+      "name": "ranked exact tier slots and shared recency",
+      "status": "PASS"
+    },
+    {
+      "name": "capacity accepts safe headroom",
+      "status": "PASS"
+    },
+    {
+      "name": "capacity rejects admission without active reserve",
+      "status": "PASS"
+    },
+    {
+      "name": "capacity rejects stale or unknown metrics",
+      "status": "PASS"
+    }
+  ]
+}
